@@ -1,6 +1,7 @@
 services:
   - type: web
     name: tiktok-reset-overlay-68258751
+    rootDir: TikTokResetOverlayRender
     runtime: node
     plan: free
     buildCommand: npm install --omit=dev
