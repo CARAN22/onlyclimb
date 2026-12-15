@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tiktok-reset-overlay-68258751
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: OVERLAY_API_KEY
+        sync: false
